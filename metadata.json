@@ -1,0 +1,6 @@
+{
+  "name": "Maia-3 Chess",
+  "description": "Play chess against human-like AI powered by Maia-3 running privately in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
